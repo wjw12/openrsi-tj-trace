@@ -1,0 +1,5 @@
+model 1 points 17 cumulative blocks 2278
+model 0 points 17 cumulative blocks 4556
+model -1 points 15 cumulative blocks 5381
+All 53 traces together have 5917 blocks.
+Integer matrix dimensions, weights, row counts and exact radius tests passed.

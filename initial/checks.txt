@@ -1,0 +1,2 @@
+8 max relative one-hole sector discrepancy (full Fock basis vs GPU) 7.949196856316121e-14
+10 max relative one-hole sector discrepancy (full Fock basis vs GPU) 1.5010215292932116e-13

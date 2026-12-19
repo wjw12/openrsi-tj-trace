@@ -1,0 +1,17 @@
+5917 blocks checked against character multiplicities
+312 independent sector bounds, minimum slack in units of 1/1024: 1
+53 trace records, max coefficient plus tail error < 2901 * 10^-18
+K at J = 0.365230000000 in 0.000020788235 0.000020801986
+K at J = 0.365320000000 in -0.000017529130 -0.000017515370
+K at J = 0.365278780000 in 0.000000017097 0.000000030849
+K at J = 0.365278880000 in -0.000000025476 -0.000000011725
+maximum distance to submitted center for Delta < 0.000000008596
+maximum distance to submitted center for Delta_mod < 0.000000000646
+maximum distance to submitted center for K_grid < 0.000000008684
+maximum distance to submitted center for K_fine < 0.000000006876
+d=1 mod 1 j 50000 trace approx 8248626638936.46854144794014208 relative difference < 81 * 10^-18
+d=1 mod 1 j 100000 trace approx 87415847167039728.5578607250313 relative difference < 1614 * 10^-18
+d=1 mod 0 j 50000 trace approx 3028145359044.26342169179781222 relative difference < 1364 * 10^-18
+d=1 mod 0 j 100000 trace approx 24854677924662158.6979674230724 relative difference < 3653 * 10^-18
+d=1 mod -1 j 50000 trace approx 31550.5010551474024743062140596 relative difference < 372 * 10^-18
+d=1 mod -1 j 100000 trace approx 499322440.868056452913381469089 relative difference < 2548 * 10^-18

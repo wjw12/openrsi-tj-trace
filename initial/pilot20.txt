@@ -1,0 +1,11 @@
+N=20 modified J=0.50, d=9, k= (2, 6) 4 (92378, 92378) 2571670 14.502 41
+W,L,U 32 1 4 sum512 4.186661683653312e-06 MiB 97.4 time seconds [0.389355560997501, 0.38272126694209874, 0.3856941240373999] GFMA/s 139.97 full block est s 69.59
+W,L,U 32 1 8 sum512 4.186661683653312e-06 MiB 97.4 time seconds [0.383612205972895, 0.38435662700794637, 0.38722444511950016] GFMA/s 140.45 full block est s 69.35
+W,L,U 64 2 4 sum512 4.1866616836533115e-06 MiB 165.1 time seconds [0.47329655406065285, 0.4737116480246186, 0.473325819009915] GFMA/s 114.05 full block est s 85.4
+W,L,U 128 4 4 sum512 4.186661683653312e-06 MiB 300.4 time seconds [0.6959221567958593, 0.6959961641114205, 0.6960345858242363] GFMA/s 77.56 full block est s 125.58
+W,L,U 128 4 8 sum512 4.186661683653312e-06 MiB 300.4 time seconds [0.6959008160047233, 0.6959310821257532, 0.6963385620620102] GFMA/s 77.57 full block est s 125.56
+W,L,U 256 4 4 sum512 4.186661683653312e-06 MiB 571.1 time seconds [0.6970229959115386, 0.696574297035113, 0.6965801338665187] GFMA/s 77.5 full block est s 125.68
+stars [((0, 0), 1), ((0, 10), 2), ((2, 6), 4), ((2, 16), 4), ((4, 12), 4), ((6, 8), 4), ((10, 10), 1)]
+Raw direct and hypothetical physical-only SU(2) initial-subspace estimates at largest-block throughput, hours
+su False equivalent full blocks per grid point 11.390080940465928 15-point hours 3.2911565177256885
+su True equivalent full blocks per grid point 3.319504047023296 15-point hours 0.959168546481867

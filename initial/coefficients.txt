@@ -1,0 +1,1 @@
+Coefficient tables: 325 max total absolute coefficient plus tail bound: 2.88324642936885469192573128129742270204719071961218805604027E-15

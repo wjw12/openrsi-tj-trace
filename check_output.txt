@@ -1,0 +1,2 @@
+N=18: K has 1 sign change(s) on the grid, first in [0.36527878, 0.36527888]
+consistent
