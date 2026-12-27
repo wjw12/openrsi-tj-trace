@@ -69,4 +69,4 @@ The first recomputes exact rational intervals from the recorded GPU results, che
 
 Jiewen Wang | Independent researcher | wjw12
 
-Developed with OpenAI Codex, including GPT-6.3 Astra workers at xhigh effort for research and independent checks. The checks are internal. The author offers the original text and data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the original code under [Apache-2.0](LICENSE). Referenced works retain their own licenses.
+Developed with OpenAI Codex, including GPT-6.3 Astra workers at xhigh effort for research and independent checks. The checks are internal. The author’s original code, text, data and agent trajectories in this revision are licensed under [MIT + No Capture v1.1 (MITNC-1.1)](LICENSE). Third-party materials retain their own terms. Earlier grants and Physics Commons submission terms remain unchanged. Referenced works retain their own licenses.
